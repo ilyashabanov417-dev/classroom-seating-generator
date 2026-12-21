@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Генератор рассадки</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Генератор рассадки класса</h1>
+
+      <div class="card">
+        <label>Список учеников (Имя Зрение Пол С_кем_нельзя):</label>
+        <textarea id="students" rows="8">
+Саша да м Катя
+Катя да ж Саша
+Миша да м нет
+Даша да ж нет
+Максим нет м Егор
+Егор нет м Максим</textarea
+        >
+
+        <div class="inputs-row">
+          <div>
+            <label>Рядов:</label>
+            <input type="number" id="rows" value="3" min="1" />
+          </div>
+          <div>
+            <label>Мест за партой:</label>
+            <input type="number" id="seats" value="2" min="1" />
+          </div>
+          <div>
+            <label>Парт в ряду:</label>
+            <input type="number" id="desks" value="4" min="1" />
+          </div>
+        </div>
+
+        <button type="button" id="btn-gen">Сделать таблицу рассадки</button>
+      </div>
+
+      <div id="result-box" class="table-box" style="display: none">
+        <div class="board-banner">ДОСКА</div>
+        <table id="seating-table"></table>
+        <button type="button" id="btn-download" class="download-btn">
+          Скачать рассадку (Excel / CSV)
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
